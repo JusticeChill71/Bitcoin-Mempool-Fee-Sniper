@@ -26,4 +26,4 @@
 Ready to optimize your Bitcoin transactions? Get the latest version from the releases page:
 
 👉 **[Download Bitcoin-Mempool-Fee-Sniper (`../../releases`)](../../releases)**
-                                                      
+                                                       
